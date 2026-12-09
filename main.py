@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""Entry for the make.fun "ETH Tomorrow: Sharpest Price Call Wins" competition.
+"""Write the make.fun "ETH Tomorrow: Sharpest Price Call Wins" entry.
 
-Writes the entry line to /output/entry.txt. Set MAKEFUN_OUTPUT_DIR to override
-the destination directory.
+The call combines a bearish direction and $1,352 target, an FOMC-driven
+liquidation catalyst, and a $1,467 daily-close invalidation level. The entry
+line is written to /output/entry.txt. Set MAKEFUN_OUTPUT_DIR to override the
+destination directory.
 """
 
 import os
 from pathlib import Path
 
-ENTRY_LINE = "ETH dumps to $1,352 on Dec 10 as crowded longs (Binance long/short 1.92) liquidate after the FOMC decision; wrong if ETH daily-closes above $1,467."
+DIRECTION_AND_TARGET = "ETH dumps to $1,352 on Dec 10"
+CATALYST_CLAUSE = (
+    "as crowded longs (Binance long/short 1.92) liquidate after the FOMC decision;"
+)
+INVALIDATION_CLAUSE = "wrong if ETH daily-closes above $1,467."
+ENTRY_LINE = " ".join(
+    (DIRECTION_AND_TARGET, CATALYST_CLAUSE, INVALIDATION_CLAUSE)
+)
 
 
 def main():

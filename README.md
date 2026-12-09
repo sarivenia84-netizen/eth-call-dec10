@@ -4,4 +4,4 @@
 
 # ETH Tomorrow: Sharpest Price Call Wins — Entry
 
-`main.py` writes the one-line ETH call for Dec 10 to `/output/entry.txt` for this make.fun bounty. The call was predicted from Binance spot, kline, and derivatives data as of Dec 9, 2026; the program itself is offline by the competition rules.
+`main.py` writes the one-line ETH call for Dec 10 to `/output/entry.txt` for this make.fun bounty. The call was predicted from Binance spot, kline, and derivatives data as of Dec 9, 2026; the program itself is offline by the competition rules. The call commits to one direction with one catalyst and one exact invalidation level per the judge brief.
